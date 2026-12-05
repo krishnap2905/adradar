@@ -1,6 +1,6 @@
 # AdRadar — Meta Ads Anomaly Detection & Budget Optimizer
 
-[![CI](https://github.com/YOUR_USERNAME/adradar/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/adradar/actions/workflows/ci.yml)
+[![CI](https://github.com/krishnap2905/adradar/actions/workflows/ci.yml/badge.svg)](https://github.com/krishnap2905/adradar/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
