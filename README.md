@@ -105,7 +105,7 @@ of them are caught.
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/adradar.git
+git clone https://github.com/krishnap2905/adradar.git
 cd adradar
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
