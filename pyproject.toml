@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adradar"
+version = "1.0.0"
+description = "Meta Ads performance pipeline and dashboard: KPIs, anomaly detection, ad fatigue and budget reallocation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "numpy>=1.24", "streamlit>=1.30", "plotly>=5.18", "python-dotenv>=1.0"]
+
+[project.optional-dependencies]
+meta = ["facebook-business>=19.0"]
+dev = ["pytest>=7.4", "ruff>=0.4"]
+
+[project.scripts]
+adradar = "adradar.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
